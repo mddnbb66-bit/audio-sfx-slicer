@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.wav
+*.mp3
+*.mp4
+*.ogg
+work/
+tmp/
+.DS_Store
+Thumbs.db
